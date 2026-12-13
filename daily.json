@@ -1,0 +1,728 @@
+{
+  "quotes": {
+    "00411A": {
+      "price": 8.57,
+      "volume": 5308.345,
+      "quoteDate": "2026-12-11",
+      "change": -0.37
+    },
+    "006201": {
+      "price": 29.4,
+      "volume": 1223.47,
+      "quoteDate": "2026-12-11",
+      "change": -2.76
+    },
+    "00679B": {
+      "price": 26.79,
+      "volume": 38867.794,
+      "quoteDate": "2026-12-11",
+      "change": 0.25
+    },
+    "00687B": {
+      "price": 28.15,
+      "volume": 22818.613,
+      "quoteDate": "2026-12-11",
+      "change": 0.25
+    },
+    "00687C": {
+      "price": 9.17,
+      "volume": 25.0,
+      "quoteDate": "2026-12-11",
+      "change": 0.07
+    },
+    "00694B": {
+      "price": 43.31,
+      "volume": 375.656,
+      "quoteDate": "2026-12-11",
+      "change": 0.11
+    },
+    "00695B": {
+      "price": 35.82,
+      "volume": 439.979,
+      "quoteDate": "2026-12-11",
+      "change": 0.19
+    },
+    "00696B": {
+      "price": 29.18,
+      "volume": 2058.321,
+      "quoteDate": "2026-12-11",
+      "change": 0.29
+    },
+    "00697B": {
+      "price": 36.43,
+      "volume": 360.606,
+      "quoteDate": "2026-12-11",
+      "change": 0.21
+    },
+    "00719B": {
+      "price": 32.27,
+      "volume": 2966.666,
+      "quoteDate": "2026-12-11",
+      "change": 0.09
+    },
+    "00720B": {
+      "price": 32.56,
+      "volume": 8271.977,
+      "quoteDate": "2026-12-11",
+      "change": 0.22
+    },
+    "00722B": {
+      "price": 34.5,
+      "volume": 3830.251,
+      "quoteDate": "2026-12-11",
+      "change": 0.24
+    },
+    "00723B": {
+      "price": 29.09,
+      "volume": 214.5,
+      "quoteDate": "2026-12-11",
+      "change": 0.22
+    },
+    "00724B": {
+      "price": 33.37,
+      "volume": 3707.513,
+      "quoteDate": "2026-12-11",
+      "change": 0.17
+    },
+    "00725B": {
+      "price": 34.46,
+      "volume": 4264.769,
+      "quoteDate": "2026-12-11",
+      "change": 0.2
+    },
+    "00726B": {
+      "price": 32.32,
+      "volume": 128.394,
+      "quoteDate": "2026-12-11",
+      "change": 0.09
+    },
+    "00727B": {
+      "price": 39.62,
+      "volume": 123.779,
+      "quoteDate": "2026-12-11",
+      "change": -0.01
+    },
+    "00734B": {
+      "price": 15.45,
+      "volume": 25.0,
+      "quoteDate": "2026-12-11",
+      "change": -0.03
+    },
+    "00740B": {
+      "price": 37.72,
+      "volume": 1479.897,
+      "quoteDate": "2026-12-11",
+      "change": 0.18
+    },
+    "00741B": {
+      "price": 37.36,
+      "volume": 107.443,
+      "quoteDate": "2026-12-11",
+      "change": -0.03
+    },
+    "00746B": {
+      "price": 35.34,
+      "volume": 72.625,
+      "quoteDate": "2026-12-11",
+      "change": 0.18
+    },
+    "00749B": {
+      "price": 30.79,
+      "volume": 134.0,
+      "quoteDate": "2026-12-11",
+      "change": 0.11
+    },
+    "00750B": {
+      "price": 31.7,
+      "volume": 100.1,
+      "quoteDate": "2026-12-11",
+      "change": 0.16
+    },
+    "00751B": {
+      "price": 31.27,
+      "volume": 9639.715,
+      "quoteDate": "2026-12-11",
+      "change": 0.19
+    },
+    "00754B": {
+      "price": 32.27,
+      "volume": 110.308,
+      "quoteDate": "2026-12-11",
+      "change": 0.2
+    },
+    "00755B": {
+      "price": 32.51,
+      "volume": 159.97,
+      "quoteDate": "2026-12-11",
+      "change": 0.18
+    },
+    "00756B": {
+      "price": 29.73,
+      "volume": 136.001,
+      "quoteDate": "2026-12-11",
+      "change": 0.04
+    },
+    "00758B": {
+      "price": 51.5,
+      "volume": 100.0,
+      "quoteDate": "2026-12-11",
+      "change": 0.25
+    },
+    "00759B": {
+      "price": 54.55,
+      "volume": 100.026,
+      "quoteDate": "2026-12-11",
+      "change": 0.35
+    },
+    "00760B": {
+      "price": 52.0,
+      "volume": 108.39,
+      "quoteDate": "2026-12-11",
+      "change": 0.4
+    },
+    "00761B": {
+      "price": 34.0,
+      "volume": 399.145,
+      "quoteDate": "2026-12-11",
+      "change": 0.19
+    },
+    "00764B": {
+      "price": 28.09,
+      "volume": 3777.875,
+      "quoteDate": "2026-12-11",
+      "change": 0.27
+    },
+    "00768B": {
+      "price": 49.58,
+      "volume": 673.087,
+      "quoteDate": "2026-12-11",
+      "change": 0.54
+    },
+    "00772B": {
+      "price": 33.42,
+      "volume": 4478.097,
+      "quoteDate": "2026-12-11",
+      "change": 0.2
+    },
+    "00773B": {
+      "price": 35.51,
+      "volume": 2164.752,
+      "quoteDate": "2026-12-11",
+      "change": 0.18
+    },
+    "00777B": {
+      "price": 32.18,
+      "volume": 102.069,
+      "quoteDate": "2026-12-11",
+      "change": 0.18
+    },
+    "00778B": {
+      "price": 33.89,
+      "volume": 100.001,
+      "quoteDate": "2026-12-11",
+      "change": 0.16
+    },
+    "00779B": {
+      "price": 28.33,
+      "volume": 407.281,
+      "quoteDate": "2026-12-11",
+      "change": 0.23
+    },
+    "00780B": {
+      "price": 37.2,
+      "volume": 123.05,
+      "quoteDate": "2026-12-11",
+      "change": 0.12
+    },
+    "00781B": {
+      "price": 27.6,
+      "volume": 130.96,
+      "quoteDate": "2026-12-11",
+      "change": 0.1
+    },
+    "00782B": {
+      "price": 30.13,
+      "volume": 121.0,
+      "quoteDate": "2026-12-11",
+      "change": 0.16
+    },
+    "00785B": {
+      "price": 34.68,
+      "volume": 54.201,
+      "quoteDate": "2026-12-11",
+      "change": 0.14
+    },
+    "00786B": {
+      "price": 32.41,
+      "volume": 26.1,
+      "quoteDate": "2026-12-11",
+      "change": 0.15
+    },
+    "00787B": {
+      "price": 32.78,
+      "volume": 13.05,
+      "quoteDate": "2026-12-11",
+      "change": 0.23
+    },
+    "00788B": {
+      "price": 30.06,
+      "volume": 42.007,
+      "quoteDate": "2026-12-11",
+      "change": 0.2
+    },
+    "00789B": {
+      "price": 47.33,
+      "volume": 126.031,
+      "quoteDate": "2026-12-11",
+      "change": 0.2
+    },
+    "00791B": {
+      "price": 58.35,
+      "volume": 100.0,
+      "quoteDate": "2026-12-11",
+      "change": 0.15
+    },
+    "00792B": {
+      "price": 31.7,
+      "volume": 129.775,
+      "quoteDate": "2026-12-11",
+      "change": 0.25
+    },
+    "00795B": {
+      "price": 26.93,
+      "volume": 12498.858,
+      "quoteDate": "2026-12-11",
+      "change": 0.28
+    },
+    "00799B": {
+      "price": 29.44,
+      "volume": 401.689,
+      "quoteDate": "2026-12-11",
+      "change": 0.19
+    },
+    "00834B": {
+      "price": 33.84,
+      "volume": 100.0,
+      "quoteDate": "2026-12-11",
+      "change": 0.12
+    },
+    "00836B": {
+      "price": 28.62,
+      "volume": 4.454,
+      "quoteDate": "2026-12-11",
+      "change": 0.13
+    },
+    "00840B": {
+      "price": 29.59,
+      "volume": 100.0,
+      "quoteDate": "2026-12-11",
+      "change": 0.14
+    },
+    "00841B": {
+      "price": 28.1,
+      "volume": 100.216,
+      "quoteDate": "2026-12-11",
+      "change": 0.14
+    },
+    "00842B": {
+      "price": 29.5,
+      "volume": 87.137,
+      "quoteDate": "2026-12-11",
+      "change": 0.06
+    },
+    "00844B": {
+      "price": 30.84,
+      "volume": 91.0,
+      "quoteDate": "2026-12-11",
+      "change": 0.21
+    },
+    "00845B": {
+      "price": 32.9,
+      "volume": 100.0,
+      "quoteDate": "2026-12-11",
+      "change": 0.11
+    },
+    "00846B": {
+      "price": 35.67,
+      "volume": 133.195,
+      "quoteDate": "2026-12-11",
+      "change": 0.04
+    },
+    "00848B": {
+      "price": 33.51,
+      "volume": 323.004,
+      "quoteDate": "2026-12-11",
+      "change": 0.18
+    },
+    "00849B": {
+      "price": 38.69,
+      "volume": 308.857,
+      "quoteDate": "2026-12-11",
+      "change": 0.11
+    },
+    "00853B": {
+      "price": 27.55,
+      "volume": 1530.055,
+      "quoteDate": "2026-12-11",
+      "change": 0.1
+    },
+    "00856B": {
+      "price": 39.06,
+      "volume": 7.0,
+      "quoteDate": "2026-12-11",
+      "change": 0.14
+    },
+    "00857B": {
+      "price": 23.4,
+      "volume": 1695.471,
+      "quoteDate": "2026-12-11",
+      "change": 0.22
+    },
+    "00858": {
+      "price": 33.87,
+      "volume": 491.622,
+      "quoteDate": "2026-12-11",
+      "change": -0.89
+    },
+    "00859B": {
+      "price": 42.61,
+      "volume": 4083.884,
+      "quoteDate": "2026-12-11",
+      "change": 0.11
+    },
+    "00860B": {
+      "price": 39.15,
+      "volume": 100.0,
+      "quoteDate": "2026-12-11",
+      "change": 0.1
+    },
+    "00862B": {
+      "price": 31.18,
+      "volume": 391.33,
+      "quoteDate": "2026-12-11",
+      "change": 0.22
+    },
+    "00863B": {
+      "price": 31.32,
+      "volume": 376.0,
+      "quoteDate": "2026-12-11",
+      "change": 0.18
+    },
+    "00864B": {
+      "price": 47.87,
+      "volume": 2597.994,
+      "quoteDate": "2026-12-11",
+      "change": 0.13
+    },
+    "00867B": {
+      "price": 29.83,
+      "volume": 400.038,
+      "quoteDate": "2026-12-11",
+      "change": 0.15
+    },
+    "00870B": {
+      "price": 27.27,
+      "volume": 12.0,
+      "quoteDate": "2026-12-11",
+      "change": 0.14
+    },
+    "00877": {
+      "price": 23.15,
+      "volume": 2578.811,
+      "quoteDate": "2026-12-11",
+      "change": -0.82
+    },
+    "00884B": {
+      "price": 28.51,
+      "volume": 314.704,
+      "quoteDate": "2026-12-11",
+      "change": 0.16
+    },
+    "00886": {
+      "price": 45.77,
+      "volume": 65.782,
+      "quoteDate": "2026-12-11",
+      "change": -1.4
+    },
+    "00887": {
+      "price": 12.82,
+      "volume": 4345.808,
+      "quoteDate": "2026-12-11",
+      "change": -0.48
+    },
+    "00888": {
+      "price": 24.93,
+      "volume": 3675.767,
+      "quoteDate": "2026-12-11",
+      "change": -1.4
+    },
+    "00890B": {
+      "price": 31.44,
+      "volume": 166.0,
+      "quoteDate": "2026-12-11",
+      "change": 0.13
+    },
+    "00928": {
+      "price": 21.56,
+      "volume": 301.136,
+      "quoteDate": "2026-12-11",
+      "change": -1.79
+    },
+    "00931B": {
+      "price": 13.56,
+      "volume": 4511.874,
+      "quoteDate": "2026-12-11",
+      "change": 0.14
+    },
+    "00933B": {
+      "price": 15.87,
+      "volume": 10531.258,
+      "quoteDate": "2026-12-11",
+      "change": 0.07
+    },
+    "00937B": {
+      "price": 14.46,
+      "volume": 61557.277,
+      "quoteDate": "2026-12-11",
+      "change": 0.09
+    },
+    "00942B": {
+      "price": 14.17,
+      "volume": 1430.536,
+      "quoteDate": "2026-12-11",
+      "change": 0.11
+    },
+    "00948B": {
+      "price": 9.33,
+      "volume": 7696.791,
+      "quoteDate": "2026-12-11",
+      "change": 0.06
+    },
+    "00950B": {
+      "price": 14.01,
+      "volume": 4547.739,
+      "quoteDate": "2026-12-11",
+      "change": 0.06
+    },
+    "00955": {
+      "price": 15.6,
+      "volume": 1429.168,
+      "quoteDate": "2026-12-11",
+      "change": -0.4
+    },
+    "00957B": {
+      "price": 13.24,
+      "volume": 436.754,
+      "quoteDate": "2026-12-11",
+      "change": 0.09
+    },
+    "00958B": {
+      "price": 9.15,
+      "volume": 355.22,
+      "quoteDate": "2026-12-11",
+      "change": 0.03
+    },
+    "00959B": {
+      "price": 9.12,
+      "volume": 2256.023,
+      "quoteDate": "2026-12-11",
+      "change": 0.04
+    },
+    "00966B": {
+      "price": 13.68,
+      "volume": 183.73,
+      "quoteDate": "2026-12-11",
+      "change": 0.08
+    },
+    "00967B": {
+      "price": 9.2,
+      "volume": 1503.679,
+      "quoteDate": "2026-12-11",
+      "change": 0.04
+    },
+    "00968B": {
+      "price": 9.17,
+      "volume": 2205.222,
+      "quoteDate": "2026-12-11",
+      "change": 0.06
+    },
+    "00969B": {
+      "price": 8.47,
+      "volume": 1867.079,
+      "quoteDate": "2026-12-11",
+      "change": 0.13
+    },
+    "00970B": {
+      "price": 9.16,
+      "volume": 889.085,
+      "quoteDate": "2026-12-11",
+      "change": 0.06
+    },
+    "009806": {
+      "price": 12.57,
+      "volume": 17.89,
+      "quoteDate": "2026-12-11",
+      "change": -0.35
+    },
+    "009807": {
+      "price": 13.82,
+      "volume": 17.331,
+      "quoteDate": "2026-12-11",
+      "change": -0.66
+    },
+    "00980B": {
+      "price": 9.28,
+      "volume": 165.569,
+      "quoteDate": "2026-12-11",
+      "change": 0.05
+    },
+    "00980D": {
+      "price": 19.63,
+      "volume": 239.88,
+      "quoteDate": "2026-12-11",
+      "change": 0.01
+    },
+    "00980T": {
+      "price": 11.02,
+      "volume": 471.78,
+      "quoteDate": "2026-12-11",
+      "change": -0.22
+    },
+    "009814": {
+      "price": 10.79,
+      "volume": 557.099,
+      "quoteDate": "2026-12-11",
+      "change": -0.29
+    },
+    "009815": {
+      "price": 10.13,
+      "volume": 1819.916,
+      "quoteDate": "2026-12-11",
+      "change": -0.36
+    },
+    "00981B": {
+      "price": 8.92,
+      "volume": 7549.056,
+      "quoteDate": "2026-12-11",
+      "change": -0.04
+    },
+    "00981D": {
+      "price": 10.11,
+      "volume": 2282.689,
+      "quoteDate": "2026-12-11",
+      "change": -0.01
+    },
+    "009822": {
+      "price": 7.81,
+      "volume": 61.85,
+      "quoteDate": "2026-12-11",
+      "change": -0.31
+    },
+    "009823": {
+      "price": 9.92,
+      "volume": 2597.244,
+      "quoteDate": "2026-12-11",
+      "change": -0.24
+    },
+    "009825": {
+      "price": 8.65,
+      "volume": 116.09,
+      "quoteDate": "2026-12-11",
+      "change": -0.35
+    },
+    "00982B": {
+      "price": 9.58,
+      "volume": 10.187,
+      "quoteDate": "2026-12-11",
+      "change": 0.04
+    },
+    "00983B": {
+      "price": 15.7,
+      "volume": 634.942,
+      "quoteDate": "2026-12-11",
+      "change": 0.16
+    },
+    "00984B": {
+      "price": 16.1,
+      "volume": 1097.46,
+      "quoteDate": "2026-12-11",
+      "change": 0.09
+    },
+    "00985D": {
+      "price": 10.04,
+      "volume": 1467.412,
+      "quoteDate": "2026-12-11",
+      "change": 0.03
+    },
+    "00986B": {
+      "price": 9.76,
+      "volume": 70.58,
+      "quoteDate": "2026-12-11",
+      "change": 0.02
+    },
+    "00986D": {
+      "price": 14.38,
+      "volume": 496.946,
+      "quoteDate": "2026-12-11",
+      "change": 0.03
+    },
+    "00987B": {
+      "price": 15.55,
+      "volume": 552.922,
+      "quoteDate": "2026-12-11",
+      "change": -0.15
+    },
+    "00987D": {
+      "price": 10.12,
+      "volume": 2833.0,
+      "quoteDate": "2026-12-11",
+      "change": 0.07
+    },
+    "00988B": {
+      "price": 18.73,
+      "volume": 1323.349,
+      "quoteDate": "2026-12-11",
+      "change": -0.07
+    },
+    "00989B": {
+      "price": 9.83,
+      "volume": 3282.693,
+      "quoteDate": "2026-12-11",
+      "change": -0.02
+    },
+    "00990B": {
+      "price": 9.82,
+      "volume": 2797.609,
+      "quoteDate": "2026-12-11",
+      "change": -0.04
+    },
+    "00992B": {
+      "price": 9.94,
+      "volume": 264.503,
+      "quoteDate": "2026-12-11",
+      "change": -0.01
+    },
+    "00998A": {
+      "price": 15.7,
+      "volume": 12331.881,
+      "quoteDate": "2026-12-11",
+      "change": -0.39
+    }
+  },
+  "nav": {},
+  "status": {
+    "上市": {
+      "ok": false,
+      "error": "ValueError"
+    },
+    "上櫃": {
+      "count": 118,
+      "ok": true
+    },
+    "NAV": {
+      "ok": false,
+      "error": "KeyError"
+    }
+  },
+  "retrievedAt": "2026-12-13T08:06:16.694505+00:00"
+}
