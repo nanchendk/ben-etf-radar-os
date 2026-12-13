@@ -26,6 +26,9 @@ jobs:
       - name: Fetch daily market and NAV data
         run: python daily.py
         continue-on-error: true
+      - name: Fetch official fund profiles
+        run: python profiles.py
+        continue-on-error: true
       - name: Fetch ETF distributions
         run: python dividends.py
         continue-on-error: true
@@ -36,4 +39,5 @@ jobs:
           git add etfs.json
           if test -f daily.json; then git add daily.json; fi
           if test -f dividends.json; then git add dividends.json; fi
+          if test -f profiles.json; then git add profiles.json; fi
           git diff --cached --quiet || (git commit -m 'Update ETF master' && git push)
