@@ -26,10 +26,14 @@ jobs:
       - name: Fetch daily market and NAV data
         run: python daily.py
         continue-on-error: true
+      - name: Fetch ETF distributions
+        run: python dividends.py
+        continue-on-error: true
       - name: Commit validated ETF snapshot
         run: |
           git config user.name etf-sync
           git config user.email etf-sync@users.noreply.github.com
           git add etfs.json
           if test -f daily.json; then git add daily.json; fi
+          if test -f dividends.json; then git add dividends.json; fi
           git diff --cached --quiet || (git commit -m 'Update ETF master' && git push)
