@@ -13,11 +13,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python sync.py
-      - run: |
+      - name: Refresh latest main and sync ETF data
+        run: |
+          git pull --ff-only origin main
+          python sync.py
+      - name: Commit validated ETF snapshot
+        run: |
           git config user.name etf-sync
           git config user.email etf-sync@users.noreply.github.com
           git add etfs.json
