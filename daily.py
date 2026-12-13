@@ -21,7 +21,7 @@ def run():
  result=json.loads(path.read_text()) if path.exists() else {'quotes':{},'nav':{}}
  codes={e['code']:e['market'] for e in master['etfs']}
  status={}; successes=0
- feeds=[('上市','https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL','證券代號','收盤價','成交股數','日期','漲跌價差'),('上櫃','https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes','SecuritiesCompanyCode','Close','TradingShares','Date','Change')]
+ feeds=[('上市','https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL','Code','ClosingPrice','TradeVolume','Date','Change'),('上櫃','https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes','SecuritiesCompanyCode','Close','TradingShares','Date','Change')]
  for market,url,code,close,vol,day,change in feeds:
   try:
    rows=fetch(url); updates={}
@@ -29,7 +29,7 @@ def run():
     c=str(row.get(code,'')).strip()
     if codes.get(c)!=market:continue
     p=number(row.get(close));d=date(row.get(day));v=number(row.get(vol))
-    if p is None or p<=0:continue
+    if p is None or p<=0 or not d:continue
     # No date is inferred from retrieval time.
     updates[c]={'price':p,'volume':v/1000 if v is not None else None,'quoteDate':d,'change':number(row.get(change))}
    if len(updates)<10:raise ValueError('Insufficient matched ETF quotes')
@@ -39,7 +39,9 @@ def run():
    status[market]={'count':len(updates),'ok':True};successes+=1
   except Exception as e:status[market]={'ok':False,'error':type(e).__name__};print(market,e)
  try:
-  rows=fetch('https://mis.twse.com.tw/stock/data/all_etf.txt')['msgArray'];updates={}
+  payload=fetch('https://mis.twse.com.tw/stock/data/all_etf.txt')
+  rows=payload.get('msgArray',[])+[row for group in payload.get('a1',[]) for row in group.get('msgArray',[])]
+  updates={}
   for row in rows:
    c=str(row.get('a','')).strip()
    if c not in codes:continue
@@ -52,6 +54,12 @@ def run():
   status['NAV']={'ok':True,'count':len(updates)};successes+=1
  except Exception as e:status['NAV']={'ok':False,'error':type(e).__name__};print('NAV',e)
  if not successes:raise RuntimeError('No successful daily data source; previous data retained')
+ # Store observations by actual source date, not the execution date.
+ history=result.setdefault('history',{})
+ for group,datekey in [('quotes','quoteDate'),('nav','disclosureDate')]:
+  for c,entry in result[group].items():
+   d=entry.get(datekey)
+   if d:history.setdefault(c,{}).setdefault(d,{}).update({group:entry})
  result['status']=status;result['retrievedAt']=datetime.datetime.now(datetime.timezone.utc).isoformat()
  for group in ('quotes','nav'):
   result[group]={c:v for c,v in result[group].items() if c in codes}
