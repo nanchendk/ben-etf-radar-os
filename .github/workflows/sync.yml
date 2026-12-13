@@ -1,0 +1,24 @@
+name: ETF master sync
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 11 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: etf-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python sync.py
+      - run: |
+          git config user.name etf-sync
+          git config user.email etf-sync@users.noreply.github.com
+          git add etfs.json
+          git diff --cached --quiet || (git commit -m 'Update ETF master' && git push)
