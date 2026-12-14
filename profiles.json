@@ -1,0 +1,3846 @@
+{
+  "retrievedAt": "2026-12-14T02:20:31.994804+00:00",
+  "count": 257,
+  "profiles": {
+    "00400A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "梁恩溢",
+      "inception": "2026-03-30",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰台股動能高息主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "高股息"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00401A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "沈馨",
+      "inception": "2026-03-31",
+      "profileDate": "2026-12-13",
+      "fullName": "摩根台灣鑫收益主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00402A": {
+      "fundType": "國外成分證券主動式交易所交易基金(股票)",
+      "manager": "洪華珍",
+      "inception": "2026-05-29",
+      "profileDate": "2026-12-13",
+      "fullName": "安聯美國科技領航主動式ETF證券投資信託基&#63754;",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "科技",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00403A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "張哲瑋",
+      "inception": "2026-04-28",
+      "benchmark": "臺灣證券交易所發行量加權股價指數",
+      "profileDate": "2026-12-13",
+      "fullName": "統一台股升級50主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00404A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "黃靜怡",
+      "inception": "2026-05-28",
+      "profileDate": "2026-12-13",
+      "fullName": "聯博台灣動能收益50主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00405A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "高日告欣",
+      "inception": "2026-05-25",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦台灣龍耀主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00406A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "張書廷",
+      "inception": "2026-06-02",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託台灣收益成長主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00407A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "趙偉志",
+      "inception": "2026-06-12",
+      "profileDate": "2026-12-13",
+      "fullName": "凱基台灣主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00408A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "張正中",
+      "inception": "2026-07-06",
+      "profileDate": "2026-12-13",
+      "fullName": "第一金台股趨勢優股息主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00409A": {
+      "fundType": "國外成分證券主動式交易所交易基金(股票)",
+      "manager": "胡家菱",
+      "inception": "2026-08-20",
+      "profileDate": "2026-12-13",
+      "fullName": "復華全球未來50主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00410A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "周力行",
+      "inception": "2026-07-23",
+      "profileDate": "2026-12-13",
+      "fullName": "永豐台灣科技趨勢主動式ETF證券投資信託基&#63754;",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "科技"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00412A": {
+      "fundType": "國外成分證券主動式交易所交易基金(股票)",
+      "manager": "蕭惠中",
+      "inception": "2026-09-23",
+      "profileDate": "2026-12-13",
+      "fullName": "安聯亞洲半導體主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "半導體",
+        "科技",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00413A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "郭明玉",
+      "inception": "2026-11-03",
+      "profileDate": "2026-12-13",
+      "fullName": "玉山臺灣關鍵科技主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "科技"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00415A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "許育誌",
+      "inception": "2026-10-06",
+      "profileDate": "2026-12-13",
+      "fullName": "群益台灣核心50主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00416A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "沈建宏",
+      "inception": "2026-10-14",
+      "profileDate": "2026-12-13",
+      "fullName": "台新臺灣中小主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00418A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "戎宜蘋",
+      "inception": "2026-10-29",
+      "profileDate": "2026-12-13",
+      "fullName": "復華台灣新星主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00419A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "游信凱",
+      "inception": "2026-11-13",
+      "profileDate": "2026-12-13",
+      "fullName": "施羅德AI科技台股主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00420A": {
+      "fundType": "國外成分證券主動式交易所交易基金(股票)",
+      "manager": "王柏強",
+      "inception": "2026-11-09",
+      "profileDate": "2026-12-13",
+      "fullName": "野村亞洲傘型證券投資信託基金之亞洲科技主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "科技",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00421A": {
+      "fundType": "國外成分證券主動式交易所交易基金(股票)",
+      "manager": "吳昱聰",
+      "inception": "2026-11-30",
+      "profileDate": "2026-12-13",
+      "fullName": "摩根收益傘型證券投資信託基金之摩根日本鑫收益主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "日本",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00422A": {
+      "fundType": "國外成分證券主動式交易所交易基金(股票)",
+      "manager": "吳昱聰",
+      "inception": "2026-11-30",
+      "profileDate": "2026-12-13",
+      "fullName": "摩根收益傘型證券投資信託基金之摩根歐洲鑫收益主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "歐洲",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00423A": {
+      "fundType": "國外成分證券主動式交易所交易基金(股票)",
+      "manager": "黃靜怡",
+      "inception": "2026-12-01",
+      "profileDate": "2026-12-13",
+      "fullName": "聯博全球股票ETF傘型證券投資信託基金之聯博全球高息增長主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "高股息",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00425A": {
+      "fundType": "國外成分證券主動式交易所交易基金(股票)",
+      "manager": "郭又語",
+      "inception": "2026-12-01",
+      "profileDate": "2026-12-13",
+      "fullName": "聯博全球股票ETF傘型證券投資信託基金之聯博未來趨勢創新龍頭主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "0050": {
+      "index": "臺灣50指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "陳重銓",
+      "inception": "2003-06-25",
+      "profileDate": "2026-12-13",
+      "fullName": "元大台灣卓越50證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "0051": {
+      "index": "臺灣中型100指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "邱鉦淵",
+      "inception": "2006-08-24",
+      "profileDate": "2026-12-13",
+      "fullName": "元大台灣中型100證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "0052": {
+      "index": "臺灣資訊科技指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "洪珮甄",
+      "inception": "2006-08-28",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦台灣科技指數證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "0053": {
+      "index": "電子類加權股價指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "陳威志",
+      "inception": "2007-07-04",
+      "profileDate": "2026-12-13",
+      "fullName": "元大台灣ETF傘型證券投資信託基金之電子科技證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "0055": {
+      "index": "MSCI台灣金融指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "程惇亞",
+      "inception": "2007-07-04",
+      "profileDate": "2026-12-13",
+      "fullName": "元大台灣ETF傘型證券投資信託基金之金融證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "金融",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "0056": {
+      "index": "臺灣高股息指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "陳威志",
+      "inception": "2007-12-13",
+      "profileDate": "2026-12-13",
+      "fullName": "元大台灣高股息證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "0057": {
+      "index": "MSCI臺灣指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "陳又又吉",
+      "inception": "2008-02-14",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦台灣ETF傘型證券投資信託基金之富邦台灣摩根指數股票型證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "0061": {
+      "index": "滬深300指數",
+      "fundType": "連結式證券指數股票型基金",
+      "manager": "張克豪",
+      "inception": "2009-08-04",
+      "profileDate": "2026-12-13",
+      "fullName": "元大標智滬深300證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "中國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "006203": {
+      "index": "MSCI&#174;臺灣指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "程惇亞",
+      "inception": "2011-04-21",
+      "profileDate": "2026-12-13",
+      "fullName": "元大摩臺證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "006204": {
+      "index": "臺灣證券交易所發行量加權股價指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "林永祥",
+      "inception": "2011-09-06",
+      "profileDate": "2026-12-13",
+      "fullName": "永豐臺灣加權ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "006205": {
+      "index": "上証180指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "林旻致",
+      "inception": "2011-08-30",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦上証180證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "006206": {
+      "index": "上證50指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "李舒禾",
+      "inception": "2012-04-25",
+      "profileDate": "2026-12-13",
+      "fullName": "元大中國傘型證券投資信託基金之上證50證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "006207": {
+      "index": "滬深300指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "廖崇文",
+      "inception": "2012-06-05",
+      "profileDate": "2026-12-13",
+      "fullName": "復華滬深300 A股證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "中國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "006208": {
+      "index": "臺灣50指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "洪珮甄",
+      "inception": "2012-06-22",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦台灣釆吉50 證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00625K": {
+      "index": "上証180指數",
+      "fundType": "國外成份/加掛外幣證券指數股票型基金",
+      "manager": "陳仲愷",
+      "inception": "2016-08-08",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦上証180證券投資信託基金-加掛人民幣ETF受益憑證-國外成份/加掛外幣證券指數股票型基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00631L": {
+      "index": "臺灣50指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "曾逸江",
+      "inception": "2014-10-23",
+      "profileDate": "2026-12-13",
+      "fullName": "元大ETF傘型證券投資信託基金之台灣50單日正向2倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00632R": {
+      "index": "臺灣50指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "陳威志",
+      "inception": "2014-10-23",
+      "profileDate": "2026-12-13",
+      "fullName": "元大ETF傘型證券投資信託基金之台灣50單日反向1倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00633L": {
+      "index": "上証180兩倍槓桿指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "林旻致",
+      "inception": "2014-11-11",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦中國ETF傘型證券投資信託基金之富邦上証180單日正向兩倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00634R": {
+      "index": "上証180反向指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "溫芳儀",
+      "inception": "2014-11-11",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦中國ETF傘型證券投資信託基金之富邦上証180單日反向一倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00635U": {
+      "index": "標普高盛黃金ER指數",
+      "fundType": "指數股票型期貨信託基金",
+      "manager": "洪佑銘",
+      "inception": "2015-04-01",
+      "profileDate": "2026-12-13",
+      "fullName": "元大標普高盛黃金ER指數股票型期貨信託基金",
+      "profileTags": [
+        "上市",
+        "期貨型",
+        "黃金原物料",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00636": {
+      "index": "富時中國A50指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "楊庭杰",
+      "inception": "2015-03-20",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰富時中國A50證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "中國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00636K": {
+      "index": "富時中國A50指數",
+      "fundType": "國外成份/加掛外幣證券指數股票型基金",
+      "manager": "楊庭杰",
+      "inception": "2017-10-24",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰富時中國A50證券投資信託基金(加掛美元受益憑證)-國外成份/加掛外幣證券指數股票型基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "中國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00637L": {
+      "index": "滬深300日報酬正向兩倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "李舒禾",
+      "inception": "2015-05-06",
+      "profileDate": "2026-12-13",
+      "fullName": "元大滬深300傘型證券投資信託基金之滬深300單日正向2倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "中國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00638R": {
+      "index": "滬深300日報酬反向一倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "張克豪",
+      "inception": "2015-05-06",
+      "profileDate": "2026-12-13",
+      "fullName": "元大滬深300傘型證券投資信託基金之滬深300單日反向1倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "中國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00639": {
+      "index": "深証100指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "陳仲愷",
+      "inception": "2015-05-20",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦深証100證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00640L": {
+      "index": "東証正向二倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "陳意雯",
+      "inception": "2015-08-27",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦日本ETF傘型證券投資信託基金之富邦日本東証單日正向兩倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "日本",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00641R": {
+      "index": "東証反向一倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "林威宇",
+      "inception": "2015-08-27",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦日本ETF傘型證券投資信託基金之富邦日本東証單日反向一倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "日本",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00642U": {
+      "index": "標普高盛原油增強超額回報指數",
+      "fundType": "指數股票型期貨信託基金",
+      "manager": "黃議玄",
+      "inception": "2015-08-27",
+      "profileDate": "2026-12-13",
+      "fullName": "元大標普高盛原油ER指數股票型期貨信託基金",
+      "profileTags": [
+        "上市",
+        "期貨型",
+        "黃金原物料",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00643": {
+      "index": "中小企業１００指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "洪祥益",
+      "inception": "2015-11-12",
+      "profileDate": "2026-12-13",
+      "fullName": "群益深証中小１００證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00643K": {
+      "index": "中小企業１００指數",
+      "fundType": "國外成份/加掛外幣證券指數股票型基金",
+      "manager": "洪祥益",
+      "inception": "2015-11-12",
+      "profileDate": "2026-12-13",
+      "fullName": "群益深証中小１００證券投資信託基金加掛—人民幣ETF受益憑證-國外成份/加掛外幣證券指數股票型基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00645": {
+      "index": "東證股價指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "陳意雯",
+      "inception": "2015-10-28",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦日本東証證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "日本",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00646": {
+      "index": "標普500指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "盧永 祥",
+      "inception": "2015-12-02",
+      "profileDate": "2026-12-13",
+      "fullName": "元大標普500傘型證券投資信託基金之標普500證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00647L": {
+      "index": "標普500 2倍槓桿指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "方雅婷",
+      "inception": "2015-12-02",
+      "profileDate": "2026-12-13",
+      "fullName": "元大標普500傘型證券投資信託基金之標普500單日正向2倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00648R": {
+      "index": "標普500反向指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "方雅婷",
+      "inception": "2015-12-02",
+      "profileDate": "2026-12-13",
+      "fullName": "元大標普500傘型證券投資信託基金之標普500單日反向1倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00650L": {
+      "index": "恒指槓桿指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "廖崇文",
+      "inception": "2016-01-13",
+      "profileDate": "2026-12-13",
+      "fullName": "復華香港ETF傘型證券投資信託基金之復華恒生單日正向二倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00651R": {
+      "index": "恒指短倉指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "廖崇文",
+      "inception": "2016-01-13",
+      "profileDate": "2026-12-13",
+      "fullName": "復華香港ETF傘型證券投資信託基金之復華恒生單日反向一倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00652": {
+      "index": "NIFTY指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "溫芳儀",
+      "inception": "2016-03-16",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦印度ETF傘型證券投資信託基金之富邦印度NIFTY證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "印度",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00653L": {
+      "index": "NIFTY正向2倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "林旻致",
+      "inception": "2016-03-16",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦印度ETF傘型證券投資信託基金之富邦印度NIFTY單日正向兩倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "印度",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00654R": {
+      "index": "NIFTY反向1倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "洪珮甄",
+      "inception": "2016-03-16",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦印度ETF傘型證券投資信託基金之富邦印度NIFTY單日反向一倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "印度",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00655L": {
+      "index": "富時中國A50指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "楊庭杰",
+      "inception": "2016-03-08",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰A50傘型證券投資信託基金之富時中國A50單日正向2倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "中國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00656R": {
+      "index": "富時中國A50指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "楊庭杰",
+      "inception": "2016-03-08",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰A50傘型證券投資信託基金之富時中國A50單日反向1倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "中國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00657": {
+      "index": "日經平均股價指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "游凱卉",
+      "inception": "2016-04-25",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰日本ETF傘型證券投資信託基金之日經225證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "日本",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00657K": {
+      "index": "日經平均股價指數",
+      "fundType": "國外成份/加掛外幣證券指數股票型基金",
+      "manager": "游凱卉",
+      "inception": "2017-10-24",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰日本ETF傘型證券投資信託基金之日經225證券投資信託基金(加掛美元受益憑證)-國外成份/加掛外幣證券指數股票型基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "日本",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00660": {
+      "index": "歐洲 STOXX50 指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "許家瑋",
+      "inception": "2016-06-01",
+      "profileDate": "2026-12-13",
+      "fullName": "元大已開發國家傘型證券投資信託基金之元大歐洲50證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "歐洲",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00661": {
+      "index": "日經225指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "許家瑋",
+      "inception": "2016-06-01",
+      "profileDate": "2026-12-13",
+      "fullName": "元大已開發國家傘型證券投資信託基金之元大日經225證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "日本",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00662": {
+      "index": "NASDAQ-100 指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "洪珮甄",
+      "inception": "2016-06-03",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦NASDAQ-100證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00663L": {
+      "index": "臺灣證券交易所發行量加權股價日報酬正向兩倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "蘇鼎宇",
+      "inception": "2016-07-01",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰臺指ETF傘型證券投資信託基金之臺灣加權指數單日正向2倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00664R": {
+      "index": "臺灣證券交易所發行量加權股價日報酬反向一倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "蘇鼎宇",
+      "inception": "2016-07-01",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰臺指ETF傘型證券投資信託基金之臺灣加權指數單日反向1倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00665L": {
+      "index": "恒生國企槓桿指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "陳仲愷",
+      "inception": "2016-07-21",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦恒生國企ETF傘型證券投資信託基金之富邦恒生國企單日正向兩倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00666R": {
+      "index": "恒生國企短倉指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "陳仲愷",
+      "inception": "2016-07-21",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦恒生國企ETF傘型證券投資信託基金之富邦恒生國企單日反向一倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00668": {
+      "index": "道瓊斯工業平均指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "蘇鼎宇",
+      "inception": "2016-10-03",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰美國ETF傘型證券投資信託基金之道瓊工業平均指數證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00668K": {
+      "index": "道瓊斯工業平均指數",
+      "fundType": "國外成份/加掛外幣證券指數股票型基金",
+      "manager": "蘇鼎宇",
+      "inception": "2017-10-24",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰道瓊工業平均指數證券投資信託基金(加掛美元受益憑證)-國外成份/加掛外幣證券指數股票型基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00669R": {
+      "index": "道瓊單日反向指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "蘇鼎宇",
+      "inception": "2016-10-03",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰美國ETF傘型證券投資信託基金之道瓊工業平均指數單日反向1倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00670L": {
+      "index": "NASDAQ-100正向2倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "陳婉寧",
+      "inception": "2017-02-14",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦NASDAQ-100 ETF 傘型證券投資信託基金之富邦NASDAQ-100單日正向兩倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "科技",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00671R": {
+      "index": "NASDAQ-100反向1倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "蘇筱婷",
+      "inception": "2016-02-14",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦NASDAQ-100 ETF傘型證券投資信託基金之富邦NASDAQ-100 單日反向一倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "科技",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00673R": {
+      "index": "標普高盛原油日報酬反向一倍ER指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "洪佑銘",
+      "inception": "2016-09-30",
+      "profileDate": "2026-12-13",
+      "fullName": "元大標普油金傘型期貨信託基金之元大標普高盛原油ER單日反向1倍指數股票型期貨信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "黃金原物料",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00674R": {
+      "index": "標普高盛黃金日報酬反向一倍ER指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "陳易廷",
+      "inception": "2016-09-30",
+      "profileDate": "2026-12-13",
+      "fullName": "元大標普油金傘型期貨信託基金之元大標普高盛黃金ER單日反向1倍指數股票型期貨信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "黃金原物料",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00675L": {
+      "index": "臺灣證券交易所發行量加權股價日報酬正向兩倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "林威宇",
+      "inception": "2016-09-23",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦臺灣加權ETF傘型證券投資信託基金之富邦臺灣加權單日正向兩倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00676R": {
+      "index": "臺灣證券交易所發行量加權股價日報酬反向一倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "王素珍",
+      "inception": "2016-09-23",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦臺灣加權ETF傘型證券投資信託基金之富邦臺灣加權單日反向一倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00678": {
+      "index": "那斯達克生技指數(NBI)",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "張晏禎",
+      "inception": "2017-01-09",
+      "profileDate": "2026-12-13",
+      "fullName": "群益那斯達克生技證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "醫療生技",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00680L": {
+      "index": "ICE美國政府20+年期債券2倍槓桿指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "蕭開豪",
+      "inception": "2017-01-11",
+      "profileDate": "2026-12-13",
+      "fullName": "元大美國政府20年期(以上)債券ETF傘型證券投資信託基金之元大美國政府20年期(以上)債券單日正向2倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "美國",
+        "公債",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00681R": {
+      "index": "ICE美國政府20+年期債券1倍反向指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "陳柏彰",
+      "inception": "2017-01-11",
+      "profileDate": "2026-12-13",
+      "fullName": "元大美國政府20年期(以上)債券ETF傘型證券投資信託基金之元大美國政府20年期(以上)債券單日反向1倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "美國",
+        "公債",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00682U": {
+      "index": "標普美元ER指數",
+      "fundType": "指數股票型期貨信託基金",
+      "manager": "黃議玄",
+      "inception": "2017-03-06",
+      "profileDate": "2026-12-13",
+      "fullName": "元大標普美元指數傘型期貨信託基金之元大標普美元ER指數股票型期貨信託基金",
+      "profileTags": [
+        "上市",
+        "期貨型",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00683L": {
+      "index": "標普美元日報酬正向兩倍ER指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "陳易廷",
+      "inception": "2017-03-06",
+      "profileDate": "2026-12-13",
+      "fullName": "元大標普美元指數傘型期貨信託基金之元大標普美元ER單日正向2倍指數股票型期貨信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00684R": {
+      "index": "標普美元日報酬反向一倍ER指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "潘昶安",
+      "inception": "2017-03-06",
+      "profileDate": "2026-12-13",
+      "fullName": "元大標普美元指數傘型期貨信託基金之元大標普美元ER單日反向1倍指數股票型期貨信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00685L": {
+      "index": "臺灣證券交易所發行量加權股價日報酬正向兩倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "洪祥益",
+      "inception": "2017-03-23",
+      "profileDate": "2026-12-13",
+      "fullName": "群益臺灣加權指數ETF傘型證券投資信託基金之群益臺灣加權指數單日正向2倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00686R": {
+      "index": "臺灣證券交易所發行量加權股價日報酬反向一倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "洪祥益",
+      "inception": "2017-03-23",
+      "profileDate": "2026-12-13",
+      "fullName": "群益臺灣加權指數ETF傘型證券投資信託基金之群益臺灣加權指數單日反向1倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00688L": {
+      "index": "彭博20年期(以上)美國公債單日正向2倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "林淑娟",
+      "inception": "2017-04-06",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰美國債券ETF傘型證券投資信託基金之20年期(以上)美國公債指數單日正向2倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "美國",
+        "公債",
+        "長天期債",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00689R": {
+      "index": "彭博20年期(以上)美國公債單日反向1倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "林淑娟",
+      "inception": "2017-04-06",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰美國債券ETF傘型證券投資信託基金之20年期(以上)美國公債指數單日反向1倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "美國",
+        "公債",
+        "長天期債",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00690": {
+      "index": "藍籌30指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "詹佳",
+      "inception": "2017-03-27",
+      "profileDate": "2026-12-13",
+      "fullName": "兆豐臺灣藍籌30ETF傘型證券投資信託基金之兆豐臺灣藍籌30 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00692": {
+      "index": "臺灣證券交易所公司治理100指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "溫芳儀",
+      "inception": "2017-05-04",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦臺灣公司治理100證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00693U": {
+      "index": "標普高盛黃豆ER指數(S&amp;P GSCI Soybeans ER Index)",
+      "fundType": "指數股票型期貨信託基金",
+      "manager": "鍾元怡",
+      "inception": "2017-04-17",
+      "profileDate": "2026-12-13",
+      "fullName": "街口標普高盛黃豆ER指數股票型期貨信託基金",
+      "profileTags": [
+        "上市",
+        "期貨型",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00700": {
+      "index": "恒生中國企業指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "謝仲愷",
+      "inception": "2017-07-21",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦恒生國企ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "中國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00701": {
+      "index": "臺灣指數公司低波動股利精選30指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "張辰煜",
+      "inception": "2017-08-09",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰低波動ETF傘型證券投資信託基金之臺灣低波動股利精選30證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00702": {
+      "index": "標普500低波動高股息指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "林淑娟",
+      "inception": "2017-08-09",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰低波動ETF傘型證券投資信託基金之美國標普500低波動高股息證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00703": {
+      "index": "MSCI中國指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "王惜安",
+      "inception": "2017-08-02",
+      "profileDate": "2026-12-13",
+      "fullName": "台新MSCI新興市場國家傘型ETF證券投資信託基金之台新MSCI中國證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "中國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00706L": {
+      "index": "標普日圓期貨日報酬正向2倍ER指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "陳易廷",
+      "inception": "2017-08-23",
+      "profileDate": "2026-12-13",
+      "fullName": "元大標普金日傘型期貨信託基金之元大標普日圓ER單日正向2倍指數股票型期貨信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00707R": {
+      "index": "標普日圓期貨日報酬反向1倍ER指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "黃議玄",
+      "inception": "2017-08-23",
+      "profileDate": "2026-12-13",
+      "fullName": "元大標普金日傘型期貨信託基金之元大標普日圓ER單日反向1倍指數股票型期貨信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00708L": {
+      "index": "標普高盛黃金日報酬正向兩倍ER指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "潘昶安",
+      "inception": "2017-08-23",
+      "profileDate": "2026-12-13",
+      "fullName": "元大標普金日傘型期貨信託基金之元大標普高盛黃金ER單日正向2倍指數股票型期貨信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "黃金原物料",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00709": {
+      "index": "富時發展歐洲指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "陳婉寧",
+      "inception": "2017-08-07",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦富時歐洲ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "歐洲",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00710B": {
+      "index": "彭博1至5年期美元高收益債券(不含中國)發行量五億美元產業10%上限指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "曹君龍",
+      "inception": "2017-08-09",
+      "profileDate": "2026-12-13",
+      "fullName": "復華全球收益ETF傘型證券投資信託基金之復華1至5年期非投資等級債券證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "債券型",
+        "中國",
+        "非投資級債",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00711B": {
+      "index": "彭博新興市場10年期以上美元投資等級債券(不含中國)國家10%上限指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "許忠成",
+      "inception": "2017-08-09",
+      "profileDate": "2026-12-13",
+      "fullName": "復華全球收益ETF傘型證券投資信託基金之復華新興市場10年期以上債券證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "債券型",
+        "中國",
+        "新興市場",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00712": {
+      "index": "富時NAREIT抵押權型不動產投資信託指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "曹君龍",
+      "inception": "2017-08-09",
+      "profileDate": "2026-12-13",
+      "fullName": "復華全球收益ETF傘型證券投資信託基金之復華富時不動產證券化證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "REITs",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00713": {
+      "index": "臺灣指數公司特選高股息低波動指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "蔡宗勳",
+      "inception": "2017-09-19",
+      "profileDate": "2026-12-13",
+      "fullName": "元大台灣高股息低波動ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00714": {
+      "index": "道瓊美國地產指數(Dow Jones U.S. Real Estate Index)",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "李鈺涵",
+      "inception": "2017-10-20",
+      "profileDate": "2026-12-13",
+      "fullName": "群益道瓊美國地產ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00715L": {
+      "index": "標普高盛布蘭特原油日報酬正向兩倍ER指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "林泳光",
+      "inception": "2017-11-08",
+      "profileDate": "2026-12-13",
+      "fullName": "街口標普高盛布蘭特原油ER單日正向2倍指數股票型期貨信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "黃金原物料",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00717": {
+      "index": "標普美國特別股指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "蘇筱婷",
+      "inception": "2017-11-13",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦標普美國特別股ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "美國",
+        "特別股",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00728": {
+      "index": "臺灣工業菁英30指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "曾萬勝",
+      "inception": "2018-04-10",
+      "profileDate": "2026-12-13",
+      "fullName": "第一金臺灣工業菁英30ETF傘型證券投資信託基金之第一金臺灣工業菁英30 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00730": {
+      "index": "道瓊斯台灣優質高股息30指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "林旻致",
+      "inception": "2018-01-30",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦道瓊臺灣優質高息30ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00731": {
+      "index": "富時台灣高股息低波動指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "劉昌祚",
+      "inception": "2018-04-12",
+      "profileDate": "2026-12-13",
+      "fullName": "復華富時台灣高股息低波動證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00733": {
+      "index": "臺灣指數公司中小型A級動能50指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "蘇筱婷",
+      "inception": "2018-05-04",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦臺灣中小A級動能50 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00735": {
+      "index": "臺韓資訊科技指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "江宇騰",
+      "inception": "2018-05-29",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰趨勢ETF傘型證券投資信託基金之臺韓科技證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00736": {
+      "index": "富時新興市場（納入A股）指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "陳世偉",
+      "inception": "2018-05-29",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰趨勢ETF傘型證券投資信託基金之富時新興市場證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "新興市場",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00737": {
+      "index": "納斯達克 CTA 全球人工智慧及機器人指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "游凱卉",
+      "inception": "2018-05-29",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰趨勢ETF傘型證券投資信託基金之納斯達克全球人工智慧及機器人證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "AI",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00738U": {
+      "index": "道瓊白銀ER指數",
+      "fundType": "指數股票型期貨信託基金",
+      "manager": "潘昶安",
+      "inception": "2018-05-23",
+      "profileDate": "2026-12-13",
+      "fullName": "元大道瓊白銀ER指數股票型期貨信託基金",
+      "profileTags": [
+        "上市",
+        "期貨型",
+        "黃金原物料",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00739": {
+      "index": "MSCI中國A股國際通指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "李舒禾",
+      "inception": "2018-06-19",
+      "profileDate": "2026-12-13",
+      "fullName": "元大MSCI中國A股國際通ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "中國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00752": {
+      "index": "MSCI中國外資自由投資50不含A及B股指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "陳雯卿",
+      "inception": "2018-10-24",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託中國外資自由投資50不含A及B股傘型ETF證券投資信託基金之中國信託MSCI中國外資自由50不含A及B股ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "中國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00753L": {
+      "index": "MSCI中國外資自由投資50不含A及B股單日正向2倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "陳雯卿",
+      "inception": "2018-10-24",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託中國外資自由投資50不含A及B股傘型ETF證券投資信託基金之中國信託MSCI中國外資自由投資50不含A及B股單日正向2倍ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "中國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00757": {
+      "index": "NYSE FANG+ Index",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "林良一",
+      "inception": "2018-11-27",
+      "profileDate": "2026-12-13",
+      "fullName": "統一NYSE FANG+ ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00762": {
+      "index": "STOXX全球人工智慧指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "方雅婷",
+      "inception": "2019-01-16",
+      "profileDate": "2026-12-13",
+      "fullName": "元大全球人工智慧ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "AI",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00763U": {
+      "index": "道瓊銅ER指數 (Dow Jones Commodity Index North American Copper ER)",
+      "fundType": "指數股票型期貨信託基金",
+      "manager": "林泳光",
+      "inception": "2018-12-12",
+      "profileDate": "2026-12-13",
+      "fullName": "街口道瓊銅ER指數股票型期貨信託基金",
+      "profileTags": [
+        "上市",
+        "期貨型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00770": {
+      "index": "標普北美科技行業指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "林淑娟",
+      "inception": "2019-01-22",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰標普北美科技ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00771": {
+      "index": "標普美國高收益特別股指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "盧永祥",
+      "inception": "2019-04-25",
+      "profileDate": "2026-12-13",
+      "fullName": "元大標普美國高息特別股ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "美國",
+        "特別股",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00775B": {
+      "index": "富時15年期以上投資等級債券指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "劉恆誌",
+      "inception": "2019-01-25",
+      "profileDate": "2026-12-13",
+      "fullName": "台新全方位收益ETF傘型證券投資信託基金之台新富時15年以上特選產業美元投資等級債券ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "債券型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00783": {
+      "index": "中証小盤500指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "陳又又吉",
+      "inception": "2019-03-20",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦多元收益ⅡETF傘型證券投資信託基金之富邦中國中証中小500ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00830": {
+      "index": "美國費城半導體指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "李翰林",
+      "inception": "2019-04-23",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰大三元ETF傘型證券投資信託基金之美國費城半導體證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "半導體",
+        "科技",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00850": {
+      "index": "臺灣永續指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "邱鉦淵",
+      "inception": "2019-08-15",
+      "profileDate": "2026-12-13",
+      "fullName": "元大臺灣ESG永續ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "ESG",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00851": {
+      "index": "SG全球AI機器人精選指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "黃鈺民",
+      "inception": "2019-07-30",
+      "profileDate": "2026-12-13",
+      "fullName": "台新SG全球AI機器人精選ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00852L": {
+      "index": "道瓊工業平均單日正向2倍指數",
+      "fundType": "槓桿/反向指數股票型基金",
+      "manager": "蘇鼎宇",
+      "inception": "2019-08-15",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰道瓊工業平均指數單日正向2倍證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "槓桿反向",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00861": {
+      "index": "NYSE FactSet全球未來通訊指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "方雅婷",
+      "inception": "2019-11-11",
+      "profileDate": "2026-12-13",
+      "fullName": "元大全球未來通訊ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00865B": {
+      "index": "彭博美國短期公債收益指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "陳韻竹",
+      "inception": "2019-11-15",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰美國收益傘型證券投資信託基金之美國短期公債ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "債券型",
+        "美國",
+        "公債",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00875": {
+      "index": "納斯達克ISE 全球網路資安指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "沈廷陽",
+      "inception": "2020-03-23",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰網路資安ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00876": {
+      "index": "iSTOXX全球5G關鍵科技指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "李政剛",
+      "inception": "2020-06-22",
+      "profileDate": "2026-12-13",
+      "fullName": "元大全球5G關鍵科技ETF證券投資信託基金(原名:元大全球未來關鍵科技ETF證券投資信託基金)",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00878": {
+      "index": "MSCI臺灣ESG永續高股息精選30指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "江宇騰",
+      "inception": "2020-07-10",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰台灣高股息傘型證券投資信託基金之台灣ESG永續高股息ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "ESG",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00881": {
+      "index": "臺灣指數公司特選臺灣上市上櫃FactSet科技龍頭通訊指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "蘇鼎宇",
+      "inception": "2020-12-01",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰台灣科技龍頭ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00882": {
+      "index": "恒生中國高股息率指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "葉松炫",
+      "inception": "2021-01-27",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託全球收益ETF傘型證券投資信託基金之中國信託恒生中國高股息ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "中國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00885": {
+      "index": "富時越南30指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "陳仲愷",
+      "inception": "2021-03-30",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦富時越南ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00891": {
+      "index": "NYSE FactSet 臺灣ESG永續關鍵半導體指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "張圭慧",
+      "inception": "2021-05-20",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託臺灣ESG永續關鍵半導體ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "半導體",
+        "科技",
+        "ESG",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00892": {
+      "index": "NYSE FactSet台灣核心半導體指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "陳又又吉",
+      "inception": "2021-06-02",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦台灣核心半導體ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "半導體",
+        "科技",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00893": {
+      "index": "NYSE FactSet 全球智能電動車指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "游凱卉",
+      "inception": "2021-06-21",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰全球智能電動車ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "電動車",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00894": {
+      "index": "臺灣指數公司特選小資高價30指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "韓聖弘",
+      "inception": "2021-08-05",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託特選小資高價30ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00895": {
+      "index": "MSCI ACWI IMI 精選未來車30指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "林威宇",
+      "inception": "2021-08-02",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦未來車ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00896": {
+      "index": "臺灣指數公司特選臺灣上市上櫃綠能及電動車指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "張苡琤",
+      "inception": "2021-09-09",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託臺灣綠能及電動車ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "電動車",
+        "綠能",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00897": {
+      "index": "NYSE FactSet 全球基因免疫生技指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "陳婉寧",
+      "inception": "2021-09-24",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦基因免疫生技ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "醫療生技",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00898": {
+      "index": "Solactive全球基因免疫與醫療革命指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "林淑娟",
+      "inception": "2021-11-11",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰全球基因免疫與醫療革命ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "醫療生技",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00899": {
+      "index": "標普全球潔淨能源精選指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "江明鴻",
+      "inception": "2022-01-12",
+      "profileDate": "2026-12-13",
+      "fullName": "富蘭克林華美全球潔淨能源ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "綠能",
+        "美國",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00900": {
+      "index": "臺灣指數公司特選臺灣上市上櫃高股息30指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "林旻致",
+      "inception": "2021-12-14",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦特選台灣高股息30 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00901": {
+      "index": "臺灣指數公司特選上市上櫃臺灣智能車供應鏈聯盟指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "王茗冠",
+      "inception": "2021-12-06",
+      "profileDate": "2026-12-13",
+      "fullName": "永豐台灣智能車供應鏈ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00902": {
+      "index": "NYSE FactSet 電池與儲能科技指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "施絜心",
+      "inception": "2022-01-18",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託電池及儲能科技ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00903": {
+      "index": "Solactive元宇宙指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "洪珮甄",
+      "inception": "2022-01-14",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦元宇宙ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00904": {
+      "index": "臺灣指數公司臺灣全市場半導體精選30指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "黃鈺民",
+      "inception": "2022-02-23",
+      "profileDate": "2026-12-13",
+      "fullName": "台新臺灣全市場半導體精選30ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "半導體",
+        "科技",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00905": {
+      "index": "臺灣指數公司特選Smart多因子指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "江明鴻",
+      "inception": "2022-04-13",
+      "profileDate": "2026-12-13",
+      "fullName": "富蘭克林華美臺灣Smart ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00907": {
+      "index": "臺灣指數公司特選臺灣優選入息存股指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "沈裕鈜",
+      "inception": "2022-05-17",
+      "profileDate": "2026-12-13",
+      "fullName": "永豐台灣優選入息存股ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00908": {
+      "index": "全球入息不動產與基礎建設指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "蘇筱婷",
+      "inception": "2022-05-10",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦全球入息不動產與基礎建設ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "電力基建",
+        "REITs",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00909": {
+      "index": "Solactive全球數位支付服務指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "楊庭杰",
+      "inception": "2022-07-01",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰全球數位支付服務ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00910": {
+      "index": "太空衛星指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "曾萬勝",
+      "inception": "2022-07-12",
+      "profileDate": "2026-12-13",
+      "fullName": "第一金太空衛星ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "航太衛星",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00911": {
+      "index": "洲際半導體指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "詹佳",
+      "inception": "2022-06-17",
+      "profileDate": "2026-12-13",
+      "fullName": "兆豐洲際半導體ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "半導體",
+        "科技",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00912": {
+      "index": "臺灣指數公司特選臺灣上市上櫃智慧50指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "韓聖弘",
+      "inception": "2022-06-22",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託臺灣智慧50ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00913": {
+      "index": "臺灣晶圓製造指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "吳朋鴻",
+      "inception": "2022-08-01",
+      "profileDate": "2026-12-13",
+      "fullName": "兆豐特選台灣晶圓製造 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00915": {
+      "index": "臺灣指數公司特選臺灣上市上櫃多因子優選高股息30指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "李郁馨",
+      "inception": "2022-08-01",
+      "profileDate": "2026-12-13",
+      "fullName": "凱基台灣優選高股息30ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00916": {
+      "index": "NYSE FactSet 全球品牌50指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "李翰林",
+      "inception": "2022-09-16",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰全球品牌50ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00917": {
+      "index": "NYSE FactSet 特選金融及數據指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "張苡琤",
+      "inception": "2022-08-18",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託特選金融及數據ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "金融",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00918": {
+      "index": "特選台灣優利高填息30指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "郭修誠",
+      "inception": "2022-11-15",
+      "profileDate": "2026-12-13",
+      "fullName": "大華銀台灣優選股利高填息30ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00919": {
+      "index": "臺灣指數公司特選臺灣上市上櫃精選高息指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "謝明志",
+      "inception": "2022-10-13",
+      "profileDate": "2026-12-13",
+      "fullName": "群益台灣精選高息ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00920": {
+      "index": "NYSE  FactSet 全球綠能ESG指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "陳婉寧",
+      "inception": "2022-10-12",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦全球ESG綠色電力ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "電力基建",
+        "ESG",
+        "綠能",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00921": {
+      "index": "特選臺灣產業龍頭存股等權重指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "吳朋鴻",
+      "inception": "2023-01-04",
+      "profileDate": "2026-12-13",
+      "fullName": "兆豐台灣產業龍頭存股等權重ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00922": {
+      "index": "MSCI台灣領袖50精選指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "蘇鼎宇",
+      "inception": "2023-03-16",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰台灣領袖 50 ETF 證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00923": {
+      "index": "臺灣指數公司特選臺灣ESG低碳50指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "邱郁茹",
+      "inception": "2023-02-24",
+      "profileDate": "2026-12-13",
+      "fullName": "群益台灣ESG低碳50ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "ESG",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00924": {
+      "index": "標普500成長指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "吳允翔",
+      "inception": "2023-04-12",
+      "profileDate": "2026-12-13",
+      "fullName": "復華美國標普500成長ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00926": {
+      "index": "彭博全球菁英 55 指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "李郁馨",
+      "inception": "2023-05-26",
+      "profileDate": "2026-12-13",
+      "fullName": "凱基全球菁英55 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00927": {
+      "index": "臺灣指數公司特選臺灣上市上櫃半導體收益指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "謝明志",
+      "inception": "2023-05-29",
+      "profileDate": "2026-12-13",
+      "fullName": "群益台灣半導體收益ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "半導體",
+        "科技",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00929": {
+      "index": "臺灣指數公司特選臺灣上市上櫃科技優息指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "許忠成",
+      "inception": "2023-06-01",
+      "profileDate": "2026-12-13",
+      "fullName": "復華台灣科技優息ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00930": {
+      "index": "臺灣指數公司特選臺灣上市上櫃ESG低碳高息40指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "林永祥",
+      "inception": "2023-07-07",
+      "profileDate": "2026-12-13",
+      "fullName": "永豐台灣ESG低碳高息40ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "ESG",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00932": {
+      "index": "臺灣ESG永續高股息等權重指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "吳朋鴻",
+      "inception": "2023-08-22",
+      "profileDate": "2026-12-13",
+      "fullName": "兆豐台灣ESG永續高股息等權重ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "ESG",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00934": {
+      "index": "臺灣指數公司特選臺灣上市上櫃優選成長高股息指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "張圭慧",
+      "inception": "2023-10-25",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託臺灣優選成長高股息ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00935": {
+      "index": "臺灣指數公司特選臺灣上市上櫃FactSet創新科技50指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "林怡君",
+      "inception": "2023-10-23",
+      "profileDate": "2026-12-13",
+      "fullName": "野村臺灣創新科技50 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00936": {
+      "index": "台灣永續高息中小型指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "黃鈺民",
+      "inception": "2023-10-30",
+      "profileDate": "2026-12-13",
+      "fullName": "台新臺灣永續高息中小型ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "ESG",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00938": {
+      "index": "臺灣指數公司特選臺灣上市上櫃優選多因子30指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "李郁馨",
+      "inception": "2024-10-14",
+      "profileDate": "2026-12-13",
+      "fullName": "凱基台灣優選30 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00939": {
+      "index": "特選臺灣高息動能指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "林良一",
+      "inception": "2024-03-08",
+      "profileDate": "2026-12-13",
+      "fullName": "統一台灣高息動能ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00940": {
+      "index": "臺灣指數公司特選臺灣價值高息指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "邱鉦淵",
+      "inception": "2024-03-18",
+      "profileDate": "2026-12-13",
+      "fullName": "元大臺灣價值高息ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00941": {
+      "index": "NYSE FactSet 上游半導體指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "葉松炫",
+      "inception": "2024-03-06",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託上游半導體ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "半導體",
+        "科技",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00943": {
+      "index": "臺灣電子成長高息等權重指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "吳朋鴻",
+      "inception": "2024-05-09",
+      "profileDate": "2026-12-13",
+      "fullName": "兆豐台灣電子成長高息等權重ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00944": {
+      "index": "臺灣指數公司特選臺灣上市上櫃FactSet臺灣趨勢動能高股息指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "林怡君",
+      "inception": "2024-04-29",
+      "profileDate": "2026-12-13",
+      "fullName": "野村臺灣趨勢動能高股息ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00945B": {
+      "index": "彭博美國企業非投資等級1-5年Ba至B債券指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "王韻茹",
+      "inception": "2024-04-22",
+      "profileDate": "2026-12-13",
+      "fullName": "凱基美國優選收益非投資等級債券ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "債券型",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00946": {
+      "index": "臺灣指數公司特選臺灣上市上櫃科技高息成長指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "洪祥益",
+      "inception": "2024-04-29",
+      "profileDate": "2026-12-13",
+      "fullName": "群益台灣科技高息成長ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "高股息",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00947": {
+      "index": "台灣IC設計動能指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "黃鈺民",
+      "inception": "2024-05-31",
+      "profileDate": "2026-12-13",
+      "fullName": "台新臺灣IC設計動能ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00949": {
+      "index": "NYSE FactSet日本護城河優勢龍頭企業指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "劉昌祚",
+      "inception": "2024-06-20",
+      "profileDate": "2026-12-13",
+      "fullName": "復華日本護城河優勢龍頭企業ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "日本",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00951": {
+      "index": "NYSE FactSet日本半導體指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "邱麒安",
+      "inception": "2024-07-16",
+      "profileDate": "2026-12-13",
+      "fullName": "台新日本半導體ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "半導體",
+        "科技",
+        "日本",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00952": {
+      "index": "臺灣指數公司特選臺灣上市上櫃FactSet優選AI 50指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "莊禮菡",
+      "inception": "2024-08-26",
+      "profileDate": "2026-12-13",
+      "fullName": "凱基優選台灣AI 50 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00953B": {
+      "index": "ICE 1-5 年 BB-B 級成熟市場信用優息美元非投資等級債券指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "李忠泰",
+      "inception": "2024-08-12",
+      "profileDate": "2026-12-13",
+      "fullName": "群益優選收益非投資等級債券ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "債券型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00954": {
+      "index": "NYSE FactSet 日本半導體指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "許家瑜",
+      "inception": "2024-08-09",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託日本ETF傘型證券投資信託基金之中國信託日本半導體ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "半導體",
+        "科技",
+        "日本",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00956": {
+      "index": "日經高股息50指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "許毓豪",
+      "inception": "2024-08-09",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託日本ETF傘型證券投資信託基金之中國信託日經高股息50ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "日本",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00960": {
+      "index": "NYSE FactSet全球航運龍頭息收指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "張怡琳",
+      "inception": "2024-09-09",
+      "profileDate": "2026-12-13",
+      "fullName": "野村全球航運龍頭息收ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00961": {
+      "index": "NYSE臺灣ESG高息指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "江明鴻",
+      "inception": "2024-10-04",
+      "profileDate": "2026-12-13",
+      "fullName": "富蘭克林華美臺灣ESG永續高息ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "ESG",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00962": {
+      "index": "台灣AI優息動能指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "王惜安",
+      "inception": "2024-11-27",
+      "profileDate": "2026-12-13",
+      "fullName": "台新臺灣AI優息動能ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00963": {
+      "index": "NYSE 全球特選高股息自由現金流指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "施絜心",
+      "inception": "2024-11-05",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託優息ETF傘型證券投資信託基金之中國信託全球高股息ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00964": {
+      "index": "NYSE 亞太高股息指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "張苡琤",
+      "inception": "2024-11-05",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託優息ETF傘型證券投資信託基金之中國信託亞太高股息ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00965": {
+      "index": "NYSE FactSet全球航太與防衛科技指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "李政剛",
+      "inception": "2024-11-05",
+      "profileDate": "2026-12-13",
+      "fullName": "元大全球航太與防衛科技ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "航太衛星",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00971": {
+      "index": "彭博研發龍頭指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "林怡君",
+      "inception": "2024-12-26",
+      "profileDate": "2026-12-13",
+      "fullName": "野村美日ETF傘型證券投資信託基金之美國創新研發龍頭ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00972": {
+      "index": "彭博日本價值動能高息指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "張怡琳",
+      "inception": "2024-12-26",
+      "profileDate": "2026-12-13",
+      "fullName": "野村美日ETF傘型證券投資信託基金之日本價值動能高息ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "高股息",
+        "日本",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009800": {
+      "index": "美國納斯達克100指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "張圭慧",
+      "inception": "2025-01-20",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託美國傘型證券投資信託基金之中國信託NASDAQ 100 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009801": {
+      "index": "Solactive美國創新科技指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "張苡琤",
+      "inception": "2025-01-20",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託美國傘型證券投資信託基金之中國信託美國創新科技ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009802": {
+      "index": "臺灣指數公司台灣上市上櫃旗艦動能50指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "林威宇",
+      "inception": "2025-03-06",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦台灣旗艦動能50 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009803": {
+      "index": "臺灣指數公司特選FactSet臺灣市值動能50指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "蔡長琛",
+      "inception": "2025-03-03",
+      "profileDate": "2026-12-13",
+      "fullName": "玉山臺灣市值動能50 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009804": {
+      "index": "富時臺灣證券交易所臺灣50權重上限30%指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "周彥名",
+      "inception": "2025-03-31",
+      "profileDate": "2026-12-13",
+      "fullName": "聯邦台灣精彩50ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009805": {
+      "index": "NYSE FactSet美國電力基建息收指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "劉恆誌",
+      "inception": "2025-05-02",
+      "profileDate": "2026-12-13",
+      "fullName": "台新美國電力基建息收ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "電力基建",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009808": {
+      "index": "臺灣護城河概念優選 50 指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "蔣松原",
+      "inception": "2025-05-06",
+      "profileDate": "2026-12-13",
+      "fullName": "華南永昌台灣優選50ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009809": {
+      "index": "S&amp;P TIP臺灣淨零轉型ESG 50指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "紀元豪",
+      "inception": "2025-09-30",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦台灣淨零轉型ESG 50 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "ESG",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00980A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "游景德",
+      "inception": "2025-04-22",
+      "benchmark": "臺灣證券交易所發行量加權股價報酬指數",
+      "profileDate": "2026-12-13",
+      "fullName": "野村臺灣智慧優選主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009810": {
+      "index": "標普全球100指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "蔡長琛",
+      "inception": "2025-07-07",
+      "profileDate": "2026-12-13",
+      "fullName": "玉山全球跨國藍籌100 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "美國",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009811": {
+      "index": "NYSE 美國50指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "吳湘菱",
+      "inception": "2025-07-24",
+      "profileDate": "2026-12-13",
+      "fullName": "統一美國50ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009812": {
+      "index": "東證股價總報酬指數",
+      "fundType": "連結式證券指數股票型基金",
+      "manager": "張怡琳",
+      "inception": "2025-09-08",
+      "profileDate": "2026-12-13",
+      "fullName": "野村日本東證ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "日本",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009813": {
+      "index": "標普500卓越50指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "楊貽甯",
+      "inception": "2025-10-08",
+      "profileDate": "2026-12-13",
+      "fullName": "貝萊德iShares 安碩標普500卓越50 ETF 證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009816": {
+      "index": "臺灣指數公司特選臺灣TOP 50指數",
+      "fundType": "國內成分證券指數股票型基金",
+      "manager": "葉菀婷",
+      "inception": "2026-01-22",
+      "profileDate": "2026-12-13",
+      "fullName": "凱基台灣 TOP 50 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009817": {
+      "index": "東証REIT總報酬指數",
+      "fundType": "連結式證券指數股票型基金",
+      "manager": "游凱卉",
+      "inception": "2026-01-26",
+      "profileDate": "2026-12-13",
+      "fullName": "國泰大和日本不動產收息ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "REITs",
+        "日本",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009818": {
+      "index": "NASDAQ 100 科技市值加權指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "蔣松原",
+      "inception": "2026-03-11",
+      "profileDate": "2026-12-13",
+      "fullName": "華南永昌NASDAQ 100科技ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009819": {
+      "index": "NYSE TIP數據中心及電力指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "陳雯卿",
+      "inception": "2026-04-14",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託美國數據中心及電力ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "電力基建",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00981A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "陳釧瑤",
+      "inception": "2025-05-15",
+      "benchmark": "臺灣證券交易所發行量加權股價指數",
+      "profileDate": "2026-12-13",
+      "fullName": "統一台股增長主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00981T": {
+      "index": "臺灣指數公司 ICE雙核債股平衡指數",
+      "fundType": "國外成分證券平衡型指數股票型基金",
+      "manager": "張意聆",
+      "inception": "2025-09-06",
+      "profileDate": "2026-12-13",
+      "fullName": "凱基雙核收息債股平衡ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "平衡型",
+        "台灣",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009820": {
+      "index": "納斯達克100增強成長指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "方雅婷",
+      "inception": "2026-04-15",
+      "profileDate": "2026-12-13",
+      "fullName": "元大納斯達克100增強成長精選ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009821": {
+      "index": "NYSE TIP全球稀土與關鍵資源指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "張怡琳",
+      "inception": "2026-06-08",
+      "profileDate": "2026-12-13",
+      "fullName": "野村全球稀土與關鍵資源ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009824": {
+      "index": "Solactive美國科技巨頭指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "李晉含",
+      "inception": "2026-06-15",
+      "profileDate": "2026-12-13",
+      "fullName": "群益美國科技巨頭ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009826": {
+      "index": "標普TIP世界股票指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "楊貽甯",
+      "inception": "2026-07-22",
+      "profileDate": "2026-12-13",
+      "fullName": "貝萊德iShares安碩世界股票ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009827": {
+      "index": "NYSE TIP未來全球算力及太空基礎建設指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "楊立楷",
+      "inception": "2026-08-24",
+      "profileDate": "2026-12-13",
+      "fullName": "玉山未來全球算力ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "電力基建",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009828": {
+      "index": "NYSE TIP台日韓PCB指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "葉松炫",
+      "inception": "2026-08-24",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託台日韓PCB ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009829": {
+      "index": "KOSPI 50指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "郭修誠",
+      "inception": "2026-08-12",
+      "profileDate": "2026-12-13",
+      "fullName": "大華銀韓國KOSPI 50 ETF 證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00982A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "陳沅易",
+      "inception": "2025-05-13",
+      "profileDate": "2026-12-13",
+      "fullName": "群益台灣精選強棒主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00982D": {
+      "fundType": "國外成分證券主動式交易所交易基金(債券)",
+      "manager": "黃詩紋",
+      "inception": "2025-09-30",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦優選收益傘型證券投資信託基金之富邦環球動態入息投資級債主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00982T": {
+      "index": "Mega TW-US Momentum Balanced ETF",
+      "fundType": "國外成分證券平衡型指數股票型基金",
+      "manager": "陳彥諦",
+      "inception": "2025-12-16",
+      "profileDate": "2026-12-13",
+      "fullName": "兆豐台美動能股債平衡ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "平衡型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009830": {
+      "index": "標普金屬及礦業精選行業指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "施絜心",
+      "inception": "2026-12-01",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託標普金屬及礦業ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009831": {
+      "index": "Solactive核心AI電力算力科技指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "江明鴻",
+      "inception": "2026-10-19",
+      "profileDate": "2026-12-13",
+      "fullName": "富蘭克林華美核心AI電力算力ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "電力基建",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009832": {
+      "index": "NYSE TIP美國黃金礦業指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "吳朋鴻",
+      "inception": "2026-10-16",
+      "profileDate": "2026-12-13",
+      "fullName": "兆豐美國黃金礦業ETF",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "黃金原物料",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009833": {
+      "index": "NYSE TIP 韓國科技30指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "林亮妤",
+      "inception": "2026-11-09",
+      "profileDate": "2026-12-13",
+      "fullName": "野村亞洲傘型證券投資信託基金之韓國科技30 ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "科技",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009834": {
+      "index": "富時TIP世界黃金指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "楊貽甯",
+      "inception": "2026-11-20",
+      "profileDate": "2026-12-13",
+      "fullName": "貝萊德iShares安碩世界黃金ETF基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "黃金原物料",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "009835": {
+      "index": "富時TIP世界礦業指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "楊貽甯",
+      "inception": "2026-11-20",
+      "profileDate": "2026-12-13",
+      "fullName": "貝萊德iShares安碩世界礦業ETF基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00983A": {
+      "fundType": "國外成分證券主動式交易所交易基金(股票)",
+      "manager": "唐祖蔭、王建武",
+      "inception": "2025-06-10",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託ARK創新主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00983D": {
+      "fundType": "國外成分證券主動式交易所交易基金(債券)",
+      "manager": "游陳達",
+      "inception": "2025-09-30",
+      "profileDate": "2026-12-13",
+      "fullName": "富邦優選收益傘型證券投資信託基金之富邦環球複合優選收益債主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00984A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "廖本隆",
+      "inception": "2025-07-03",
+      "profileDate": "2026-12-13",
+      "fullName": "安聯台灣高息成長主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "高股息",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00984D": {
+      "fundType": "國外成分證券主動式交易所交易基金(債券)",
+      "manager": "陳俊憲",
+      "inception": "2026-01-22",
+      "profileDate": "2026-12-13",
+      "fullName": "聯博優選全球非投資等級債券主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00985A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "林浩詳",
+      "inception": "2025-07-08",
+      "benchmark": "富時臺灣證券交易所臺灣50報酬指數",
+      "profileDate": "2026-12-13",
+      "fullName": "野村臺灣增強50主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00985B": {
+      "index": "ICE ESG 0-5年期BBB級成熟市場大型美元公司債指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "呂汶芳",
+      "inception": "2025-09-02",
+      "profileDate": "2026-12-13",
+      "fullName": "群益0-5年期ESG投資等級公司債ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "債券型",
+        "ESG",
+        "公司債",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00986A": {
+      "fundType": "國外成分證券主動式交易所交易基金(股票)",
+      "manager": "蘇聖峰",
+      "inception": "2025-08-18",
+      "profileDate": "2026-12-13",
+      "fullName": "台新全球龍頭成長主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00987A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "魏永祥",
+      "inception": "2025-12-16",
+      "profileDate": "2026-12-13",
+      "fullName": "台新臺灣優勢成長主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00988A": {
+      "fundType": "國外成分證券主動式交易所交易基金(股票)",
+      "manager": "陳意婷",
+      "inception": "2025-10-21",
+      "profileDate": "2026-12-13",
+      "fullName": "統一全球創新主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "全球",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00989A": {
+      "fundType": "國外成分證券主動式交易所交易基金(股票)",
+      "manager": "蓋欣聖",
+      "inception": "2025-10-14",
+      "profileDate": "2026-12-13",
+      "fullName": "摩根大美國領先科技主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "科技",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00990A": {
+      "fundType": "國外成分證券主動式交易所交易基金(股票)",
+      "manager": "吳昭豪",
+      "inception": "2025-12-02",
+      "profileDate": "2026-12-13",
+      "fullName": "元大全球AI新經濟主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00991A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "呂宏宇",
+      "inception": "2025-12-09",
+      "benchmark": "臺灣證券交易所發行量加權股價報酬指數",
+      "profileDate": "2026-12-13",
+      "fullName": "復華台灣未來50主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00991B": {
+      "index": "ICE TIP 10年期以上 A 級成熟市場美元公司債指數",
+      "fundType": "國外成分證券指數股票型基金",
+      "manager": "楊貽甯",
+      "inception": "2026-07-22",
+      "profileDate": "2026-12-13",
+      "fullName": "貝萊德iShares安碩10年期以上A級美元公司債ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "債券型",
+        "公司債",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00992A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "陳朝政",
+      "inception": "2025-12-16",
+      "profileDate": "2026-12-13",
+      "fullName": "群益台灣科技創新主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "科技"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00993A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "郭勁甫",
+      "inception": "2026-01-20",
+      "benchmark": "臺灣證券交易所發行量加權股價指數",
+      "profileDate": "2026-12-13",
+      "fullName": "安聯台灣主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00994A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "張正中",
+      "inception": "2025-12-26",
+      "benchmark": "富時臺灣證券交易所臺灣50指數",
+      "profileDate": "2026-12-13",
+      "fullName": "第一金台股趨勢優選主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00995A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "林奕邦",
+      "inception": "2026-01-13",
+      "profileDate": "2026-12-13",
+      "fullName": "中國信託台灣卓越成長主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00996A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "王仲良",
+      "inception": "2026-03-16",
+      "profileDate": "2026-12-13",
+      "fullName": "兆豐台灣豐收主動式ETF 證券投資信託基&#63754;",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00997A": {
+      "fundType": "國外成分證券主動式交易所交易基金(股票)",
+      "manager": "吳承恕",
+      "inception": "2026-03-30",
+      "profileDate": "2026-12-13",
+      "fullName": "群益美國增長主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "美國",
+        "海外成分"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    },
+    "00999A": {
+      "fundType": "國內成分證券主動式交易所交易基金(股票)",
+      "manager": "游景德",
+      "inception": "2026-04-21",
+      "profileDate": "2026-12-13",
+      "fullName": "野村臺灣策略高息主動式ETF證券投資信託基金",
+      "profileTags": [
+        "上市",
+        "股票型",
+        "主動式",
+        "高股息",
+        "台灣"
+      ],
+      "profileSource": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+    }
+  },
+  "source": "https://openapi.twse.com.tw/v1/opendata/t187ap47_L"
+}
