@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14T10:20:16.049419+08:00",
+  "date": "2026-12-15T16:17:45.870951+08:00",
   "etfs": [
     {
       "code": "00400A",
@@ -306,19 +306,6 @@
       "tags": [
         "上市",
         "主動式"
-      ],
-      "index": "",
-      "classification": "名稱及代號初步推定"
-    },
-    {
-      "code": "00427A",
-      "name": "匯豐PLUS台灣AI動能主動式ETF",
-      "market": "上市",
-      "listed": "2026-12-21",
-      "tags": [
-        "上市",
-        "主動式",
-        "台灣"
       ],
       "index": "",
       "classification": "名稱及代號初步推定"
@@ -5069,6 +5056,20 @@
       "classification": "名稱及代號初步推定"
     }
   ],
-  "removed": [],
+  "removed": [
+    {
+      "code": "00427A",
+      "name": "匯豐PLUS台灣AI動能主動式ETF",
+      "market": "上市",
+      "listed": "2026-12-21",
+      "tags": [
+        "上市",
+        "主動式",
+        "台灣"
+      ],
+      "index": "",
+      "classification": "名稱及代號初步推定"
+    }
+  ],
   "source": "TWSE ISIN 上市及上櫃清單"
 }
