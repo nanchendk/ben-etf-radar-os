@@ -4885,15 +4885,15 @@
       "ok": true
     },
     "上櫃": {
-      "count": 115,
-      "ok": true
+      "ok": false,
+      "error": "HTTPError"
     },
     "NAV": {
       "ok": true,
       "count": 367
     }
   },
-  "retrievedAt": "2026-12-25T17:30:01.724632+00:00",
+  "retrievedAt": "2026-12-26T16:46:10.648395+00:00",
   "history": {
     "00411A": {
       "2026-12-11": {
